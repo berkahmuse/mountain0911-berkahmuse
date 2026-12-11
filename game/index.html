@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostbound Pass - When the Mountain Calls</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#07111f; color:#e8f4ff; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  #wrap { display:flex; gap:14px; padding:14px; align-items:flex-start; justify-content:center; }
+  #mapbox { background:#0b1c30; border:2px solid #3d6b8f; border-radius:10px; padding:10px 12px; box-shadow:0 0 28px #123a5c; }
+  #map { margin:0; font-size:19px; line-height:21px; letter-spacing:1px; white-space:pre; }
+  #side { width:408px; background:#0d2138; border:2px solid #3d6b8f; border-radius:10px; padding:10px 12px; font-size:13px; line-height:1.34; }
+  h1 { font-size:21px; margin:0; color:#bfe9ff; letter-spacing:1px; }
+  .sub { color:#8fc3e8; margin:2px 0 8px; }
+  .quest { background:#173a5c; border-left:5px solid #ffd166; padding:7px 9px; margin:8px 0; }
+  .intent { background:#4a1420; border-left:5px solid #ff5d73; padding:7px 9px; margin:8px 0; min-height:0; }
+  .gear { color:#ffe9a8; } .dim { color:#93b8d4; } .good { color:#8ff0b3; } .bad { color:#ff8fa0; }
+  #log { color:#cfe8fa; } #log div { margin:2px 0; }
+  .bar { color:#ff7b8c; letter-spacing:1px; } .oil { color:#ffd166; }
+  kbd { background:#1d4568; border:1px solid #5b8db4; border-bottom-width:3px; border-radius:4px; padding:0 5px; }
+  #overlay { position:fixed; inset:0; display:none; place-items:center; background:rgba(3,10,20,.72); }
+  #card { width:620px; background:#0d2138; border:3px solid #ffd166; border-radius:14px; padding:26px 32px; text-align:center; font-size:17px; line-height:1.55; }
+  #card h2 { font-size:34px; margin:0 0 8px; color:#ffe9a8; }
+  .credit { margin-top:8px; font-size:12.5px; color:#7fa8c8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="mapbox"><pre id="map" aria-label="ASCII map of the frostbound mountain pass"></pre></div>
+  <aside id="side"></aside>
+</div>
+<div id="overlay"><div id="card"></div></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

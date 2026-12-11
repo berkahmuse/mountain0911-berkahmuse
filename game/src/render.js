@@ -33,7 +33,7 @@ export function render(state, els) {
   els.map.innerHTML = html;
   const region = regionOf(p.x, p.y);
   const telling = state.foes.filter((f) => f.hp > 0 && f.tell);
-  const near = state.foes.filter((f) => f.hp > 0 && dist(f, p) <= 6)
+  const near = state.foes.filter((f) => f.hp > 0 && dist(f, p) <= 6).slice(0, 3)
     .map((f) => `${FOE_TYPES[f.kind].glyph} ${FOE_TYPES[f.kind].name} HP${f.hp} (${FOE_TYPES[f.kind].move})`).join('<br>') || 'none in sight';
   const mini = [0, 1, 2].map((r) => [0, 1, 2].map((c) => {
     const i = r * 3 + c;
